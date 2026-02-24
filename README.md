@@ -1,2 +1,3 @@
 # hello-world
-learn
+learn   学习
+sometimes i field lonely
